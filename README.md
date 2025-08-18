@@ -5,14 +5,11 @@ tags: []
 ---
 
 <H1 align="center">
-YOLOv8 Object Detection with DeepSORT Tracking(ID + Trails) </H1>
+YOLOv8 Object Detection with DeepSORT Tracking(ID + trace) </H1>
 
 ## Google Colab File Link (A Single Click Solution)
-The google colab file link for yolov8 object detection and tracking is provided below, you can check the implementation in Google Colab, and its a single click implementation, you just need to select the Run Time as GPU, and click on Run All.
 
-[`Google Colab File`](https://colab.research.google.com/drive/1U6cnTQ0JwCg4kdHxYSl2NAhU4wK18oAu?usp=sharing)
-
-## Object Detection and Tracking (ID + Trails)  using YOLOv8 on Custom Data
+## Object Detection and Tracking (ID + trace)  using YOLOv8 on Custom Data
 ## Google Colab File Link (A Single Click Solution)
 [`Google Colab File`](https://colab.research.google.com/drive/1dEpI2k3m1i0vbvB4bNqPRQUO0gSBTz25?usp=sharing)
 
@@ -85,4 +82,5 @@ python predict.py model=yolov8l.pt source="test3.mp4" show=True
 
 
 [![Watch the Complete Tutorial for the Step by Step Explanation](https://img.youtube.com/vi/9jRRZ-WL698/0.jpg)]([https://www.youtube.com/watch?v=StTqXEQ2l-Y](https://www.youtube.com/watch?v=9jRRZ-WL698))
+
 
